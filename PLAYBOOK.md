@@ -17,7 +17,7 @@ This repository is our agency's operating playbook for **Claude Duet** (cloud pr
 - `roles/front-facing-strategist.md` — Proactive call prep, client comms, objection handling, and dual handoffs.
 - `roles/content-strategist.md` — Live-SERP content briefs, information-gain angles, and E-E-A-T/anti-slop QA.
 - `roles/technical-seo.md` — Translating crawl/indexation/CWV/rendering issues into dev-ready tickets with business justification.
-- `skills/` — Portable `SKILL.md` workflows for Duet (`client-call-prep`, `seo-content-brief`, `post-call-handoff`, `exec-seo-update`).
+- `skills/` — Portable `SKILL.md` workflows for Duet (`client-call-prep`, `seo-content-brief`, `post-call-handoff`, `exec-seo-update`, `client-file-management`).
 - `templates/_client-card-template.md` — Blank 1-page client context card to paste into private Duet Channels.
 
 ## 5. Cross-model execution standard (Claude and GPT)
@@ -26,12 +26,14 @@ Use these skills as a layer on top of the role-specific workflows and live agenc
 | Workflow | Load |
 | --- | --- |
 | Resume client work; "next", "go", "continue"; switch between Claude and GPT | [seo-workflow-checkpoint](skills/seo-workflow-checkpoint/SKILL.md) |
+| Organize local client files, find current versions, reconcile duplicates, or propose safe file operations | [client-file-management](skills/client-file-management/SKILL.md) |
 | Before advancing or handing off any substantive output | [deliverable-qa](skills/deliverable-qa/SKILL.md) |
 | Make or revise a Word, Google Docs, PDF, or HTML report/brief | [franco-document-design](skills/franco-document-design/SKILL.md) |
 | Make or revise an Excel workbook or Google Sheet | [franco-spreadsheet-design](skills/franco-spreadsheet-design/SKILL.md) |
 | Make or revise an executive deck or client presentation | [franco-presentation-design](skills/franco-presentation-design/SKILL.md) |
 
 - A continuation request authorizes the next bounded set of routine steps within the previously approved scope: execute, check the actual artifact, fix material issues, and record the outcome. Do not keep asking whether to perform routine QA or stop at a plan when the work is possible.
+- Local file management begins read-only within an approved client folder. Moving, renaming, copying existing files, or archiving requires a preview and specific batch approval. Preserve original files and avoid cross-client access; keep populated manifests and client files out of this repository.
 - Stop for actual strategic decisions, blockers, mandatory human approvals, and actions beyond the authorized scope. The shadow-mode rules above remain in force; "next" never authorizes sending messages, publishing or deploying changes, modifying external assets, or spending money.
 - Show compact progress with verified stage states, evidence links, the current deliverable, real blockers, and one concrete next action. Count stages only when scope is known; never make up progress percentages or claim QA without evidence. Keep draft, verified, approved, delivered, and completed distinct.
 - Preserve the client/agency's existing style reference. Use the native file tools and appropriate format skill, then perform actual format and factual QA. A template match must not alter approved content. Do not invent branding, figures, sources, approvals, or outcomes.
