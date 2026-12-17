@@ -28,13 +28,14 @@ Treat "next" as permission to continue existing authorized work, never as blanke
 
 ## Verify before advancing
 
-Apply the deliverable-qa skill to substantive outputs. Use the appropriate format skill for documents, workbooks, or decks. For each stage, define observable acceptance criteria, inspect the actual result, repair correctable defects, and record evidence or the exact missing check. If independent review is required by the SOP, request or obtain it only when authorized and distinguish self-review from independent review. Avoid blanket confidence claims.
+For meaningful strategy or deliverables, apply knowledge-to-delivery to connect current applicable SOPs, prior client decisions, relevant approved knowledge and original evidence to the exact artifact. Report missing knowledge inputs and material strategic trade-offs; do not manufacture a human decision. Apply the deliverable-qa skill to substantive outputs, including its human-review gate before client-facing handoff. Use the appropriate format skill for documents, workbooks, or decks. For each stage, define observable acceptance criteria, inspect the actual result, repair correctable defects, and record evidence or the exact missing check. If independent review is required by the SOP, request or obtain it only when authorized and distinguish self-review from independent review. Avoid blanket confidence claims.
 
 Use these precise state labels:
 - Not started: no work performed.
 - In progress: work begun, result not yet ready.
 - Ready for review: artifact exists; review or acceptance remains outstanding.
-- Verified: named checks passed on the stated version; not necessarily approved.
+- Verified: named AI/technical checks passed on the stated version; not necessarily human-reviewed or approved.
+- Human-reviewed: actual reviewer assessed this exact version and scope; outcome/approval is explicit, not inferred.
 - Approved: authorized reviewer explicitly accepted the stated version/scope.
 - Delivered: artifact and required handoff are confirmed.
 - Blocked: named dependency or decision prevents advancement.
