@@ -17,7 +17,7 @@ This repository is our agency's operating playbook for **Claude Duet** (cloud pr
 - `roles/front-facing-strategist.md` — Proactive call prep, client comms, objection handling, and dual handoffs.
 - `roles/content-strategist.md` — Live-SERP content briefs, information-gain angles, and E-E-A-T/anti-slop QA.
 - `roles/technical-seo.md` — Translating crawl/indexation/CWV/rendering issues into dev-ready tickets with business justification.
-- `skills/` — Portable `SKILL.md` workflows for Duet (`client-call-prep`, `seo-content-brief`, `post-call-handoff`, `exec-seo-update`, `client-file-management`).
+- `skills/` — Portable `SKILL.md` workflows for Duet (`client-call-prep`, `seo-content-brief`, `post-call-handoff`, `exec-seo-update`, `client-file-management`, `knowledge-to-delivery`).
 - `templates/_client-card-template.md` — Blank 1-page client context card to paste into private Duet Channels.
 
 ## 5. Cross-model execution standard (Claude and GPT)
@@ -27,6 +27,7 @@ Use these skills as a layer on top of the role-specific workflows and live agenc
 | --- | --- |
 | Resume client work; "next", "go", "continue"; switch between Claude and GPT | [seo-workflow-checkpoint](skills/seo-workflow-checkpoint/SKILL.md) |
 | Organize local client files, find current versions, reconcile duplicates, or propose safe file operations | [client-file-management](skills/client-file-management/SKILL.md) |
+| Translate current SOPs, Notebook/Tothbot knowledge and client decisions into concrete strategy or deliverable checks | [knowledge-to-delivery](skills/knowledge-to-delivery/SKILL.md) |
 | Before advancing or handing off any substantive output | [deliverable-qa](skills/deliverable-qa/SKILL.md) |
 | Make or revise a Word, Google Docs, PDF, or HTML report/brief | [franco-document-design](skills/franco-document-design/SKILL.md) |
 | Make or revise an Excel workbook or Google Sheet | [franco-spreadsheet-design](skills/franco-spreadsheet-design/SKILL.md) |
