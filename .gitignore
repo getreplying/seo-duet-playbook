@@ -1,0 +1,29 @@
+# Local test and packaging artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+.DS_Store
+*.zip
+*.tar.gz
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.pdf
+*.docx
+*.pptx
+*.pem
+*.key
+
+# Keep private workspace data out of this repository
+/clients/
+/client-data/
+/private/
+/exports/
+/downloads/
+/artifacts/
+/local/
+/tmp/

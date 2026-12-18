@@ -12,6 +12,8 @@ Use this skill whenever preparing for a client check-in, QBR, or ad-hoc client c
 2. List every action item promised on the previous call and check whether it is completed, in progress, or at risk.
 3. Open any recently discussed client money pages, newly published URLs, or cited competitor pages in the browser to confirm their current live state (Title, H1, content live/updated, CTA working).
 
+If the context card, recent records or live browser are unavailable, use only verified evidence, identify the precise gap and distinguish an unverified item from a confirmed status. Do not infer completion or make up sentiment.
+
 ## Step 2: Output the 1-Page Strategist Cheat Sheet
 Keep the output tight enough to scan 5 minutes before joining Zoom/Meet:
 

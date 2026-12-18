@@ -54,6 +54,6 @@ Record only evidence-backed results. Use the minimum relevant checks, not an unb
 - **Human review / approval outstanding:** identified reviewer (if evidenced), exact version and decision; AI review is not a substitute.
 - **Human approval evidenced:** reviewer, date, version/scope and evidence reference. Do not imply approval of unreviewed changes or delivery.
 
-A critical factual, calculation, source, scope or usability defect blocks handoff as ready. A draft may be shared with Franco for review clearly labeled with known gaps. Required human approval and external sending/publishing are separate from technical QA.
+A critical factual, calculation, source, scope or usability defect blocks handoff as ready. A draft may be shared privately with the responsible strategist for review clearly labeled with known gaps. Required human approval and external sending/publishing are separate from technical QA.
 
 Conclude with the artifact link, result of relevant checks, material remaining risks, and the next concrete action. Only report the overall task complete once its acceptance criteria are actually met. Do not add a separate QA tracker unless requested.
