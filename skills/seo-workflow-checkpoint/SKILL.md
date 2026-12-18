@@ -5,7 +5,7 @@ description: Continue authorized SEO/AEO/GEO client work after "next", "go", "co
 
 # SEO workflow checkpoint
 
-Use the existing playbook, live agency procedures, and official task record. Keep client data in approved workspaces; the private playbook contains reusable instructions only. This skill never grants access, permission to publish, or permission to send messages.
+Use the existing playbook, live agency procedures, and official task record. Keep client data in approved workspaces; the public repository is for reusable instructions only. This skill never grants access, permission to publish, or permission to send messages.
 
 ## Resume from the source of truth
 
@@ -16,7 +16,7 @@ Use the existing playbook, live agency procedures, and official task record. Kee
 
 ## Continue, not permission ping-pong
 
-When Franco says "next", "go", or "continue", resume the existing authorized task. Complete the consecutive low-risk steps needed to reach a useful result: prepare, execute, verify, fix material issues, and save a permitted draft/checkpoint. Do not stop after proposing an action that can already be done. Avoid opening new workstreams or changing the requested priority.
+When the user says "next", "go", or "continue", resume the existing authorized task. Complete the consecutive low-risk steps needed to reach a useful result: prepare, execute, verify, fix material issues, and save a permitted draft/checkpoint. Do not stop after proposing an action that can already be done. Avoid opening new workstreams or changing the requested priority.
 
 Stop when:
 - A genuine decision changes strategy, budget, scope, commercial claims, owner, deadline, or acceptance criteria.
